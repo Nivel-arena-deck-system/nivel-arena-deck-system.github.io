@@ -1,6 +1,6 @@
 # NIVEL ARENA DECK SYSTEM — Web / PWA 3.216.0
 
-在线使用：**https://william-dynamix.github.io/nivel-arena-deck-system/**
+在线使用：**https://nivel-arena-deck-system.github.io/**
 
 本仓库保存可直接部署的纯静态 Web / PWA 站点。应用在浏览器端运行，完整规则引擎由 Kotlin 编译为 WebAssembly；无需后端服务。
 
