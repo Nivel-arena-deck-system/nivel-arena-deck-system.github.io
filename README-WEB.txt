@@ -1,6 +1,8 @@
 NIVEL ARENA DECK SYSTEM — Web/PWA 3.216.0
 =========================================
 
+在线使用：https://nivel-arena-deck-system.github.io/
+
 将本目录的所有内容原样部署到任意静态网站根目录（GitHub Pages、Cloudflare Pages、Netlify、自建 Nginx）。
 首次打开需要 HTTP(S) 和网络连接；随后可以安装为 PWA，并在“设置 → 离线资源”下载完整离线资源。
 
