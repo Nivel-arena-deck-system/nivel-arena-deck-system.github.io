@@ -1,0 +1,48 @@
+{
+  "cardCount": 1110,
+  "ipCount": 6,
+  "ips": [
+    "妮姬",
+    "第七史詩",
+    "永恆輪迴",
+    "棕色塵埃2",
+    "蔚藍檔案",
+    "劍星"
+  ],
+  "qaCount": 261,
+  "qaCoveredCards": 186,
+  "sources": [
+    "NIVEL ARENA 繁中資料庫 (儀內)",
+    "NIVEL ARENA 中文工具箱"
+  ],
+  "translation": "卡牌效果與 Q&A 為官方資料之中文譯文",
+  "generatedAt": "2026-12-14T06:40:54.754Z",
+  "artCount": 1646,
+  "newIps": [
+    "蔚藍檔案",
+    "劍星"
+  ],
+  "starterDecks": [
+    "ST01",
+    "ST02",
+    "ST03",
+    "ST04",
+    "ST05",
+    "ST06",
+    "ST07",
+    "ST08",
+    "ST09",
+    "ST10",
+    "ST11",
+    "ST12",
+    "ST13",
+    "ST14"
+  ],
+  "mergedAt": "2026-12-19",
+  "appVersion": "2.4.0",
+  "simulator": "核心規則與關鍵詞模擬（起手調度、逐步效果演示、傷害翻牌公開與部分卡牌效果自動化）",
+  "keywordRulesSource": "NIVEL ARENA 完整規則書 Ver.2.4（第 10 章與相關規則）",
+  "baseUi": "KenWei-F/NIVEL-ARENA-DECK-SYSTEM · Develop (v1.0.2)",
+  "secondarySource": "https://nivel-data-deckbuilder.pages.dev/",
+  "notes": "卡牌效果與 Q&A 為官方資料之中文譯文；支援繁 / 簡顯示切換。"
+}

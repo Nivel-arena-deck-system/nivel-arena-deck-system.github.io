@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0f1520">
+    <meta name="description" content="NIVEL ARENA 离线牌组工具与完整规则模拟对战（Web 版）">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <title>NIVEL ARENA DECK SYSTEM</title>
+    <style>
+        html, body { width: 100%; height: 100%; margin: 0; background: #0f1520; color: #f4f6f8; }
+        #boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; font-family: system-ui, sans-serif; }
+        #boot strong { font-size: 26px; letter-spacing: 0.08em; }
+        #boot span { color: #8fb7a7; font-size: 12px; letter-spacing: 0.16em; }
+        #boot-status { color: #aeb8c4; font-size: 13px; }
+    </style>
+</head>
+<body>
+<div id="boot">
+    <strong>NIVEL ARENA</strong>
+    <span>DECK SYSTEM</span>
+    <div id="boot-status">Loading WASM runtime…</div>
+</div>
+<script>
+    // Compose Multiplatform opportunistically stores fetched resources in the
+    // Cache API. Some browsers reject individual Cache.put() calls (quota or
+    // interrupted responses) even though the resource itself loaded. Keep that
+    // optimisation best-effort so it can never break app startup.
+    if (typeof Cache !== 'undefined' && Cache.prototype && Cache.prototype.put) {
+        const originalPut = Cache.prototype.put;
+        Cache.prototype.put = function (request, response) {
+            return originalPut.call(this, request, response).catch(function (error) {
+                console.warn('NIVEL: resource cache write skipped', error);
+            });
+        };
+    }
+</script>
+<script src="nivel-web.js"></script>
+<script src="nivel-arena-web.js"></script>
+<script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+            fetch('sw.js', { method: 'HEAD' }).then(function (response) {
+                if (response.ok) return navigator.serviceWorker.register('sw.js');
+            }).catch(function () {});
+        });
+    }
+</script>
+<script>
+    // Compose replaces the document body with its canvas viewport. Keep a short
+    // loading hint visible until the module starts rendering.
+    setTimeout(() => {
+        const status = document.getElementById('boot-status');
+        if (status) status.textContent = 'Preparing card data and rules engine…';
+    }, 800);
+</script>
+</body>
+</html>
