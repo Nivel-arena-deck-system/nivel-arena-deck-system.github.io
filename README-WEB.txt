@@ -1,4 +1,4 @@
-NIVEL ARENA DECK SYSTEM — Web/PWA 3.215.0
+NIVEL ARENA DECK SYSTEM — Web/PWA 3.216.0
 =========================================
 
 将本目录的所有内容原样部署到任意静态网站根目录（GitHub Pages、Cloudflare Pages、Netlify、自建 Nginx）。
@@ -6,6 +6,9 @@ NIVEL ARENA DECK SYSTEM — Web/PWA 3.215.0
 
 目录中 sw.js 与 asset-manifest.json 由 scripts/package_web.py 生成，请勿单独移动其中的文件。
 本机预览：python -m http.server 8779 --bind 127.0.0.1
+
+3.216.0 说明：
+- 桌面端卡牌浏览、手牌与棋盘改用高清全尺寸卡图；卡牌详情改为大卡图＋右侧宽松文本的双栏排版。
 
 3.215.0 说明：
 - 桌面端横版模拟对战使用官方场地布局：等级区在左、三个单位区在上、伤害区与技能区在下、牌库与弃置区在右。
