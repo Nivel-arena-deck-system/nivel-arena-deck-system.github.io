@@ -1,4 +1,4 @@
-NIVEL ARENA DECK SYSTEM — Web/PWA 3.216.0
+NIVEL ARENA DECK SYSTEM — Web/PWA 3.217.0
 =========================================
 
 在线使用：https://nivel-arena-deck-system.github.io/
@@ -8,6 +8,10 @@ NIVEL ARENA DECK SYSTEM — Web/PWA 3.216.0
 
 目录中 sw.js 与 asset-manifest.json 由 scripts/package_web.py 生成，请勿单独移动其中的文件。
 本机预览：python -m http.server 8779 --bind 127.0.0.1
+
+3.217.0 说明：
+- 对战模拟器顶栏「重选」改为红底「退出」按钮。
+- 桌面端官方棋盘恢复 IP 主题卡垫皮肤，并裁掉旧版右侧等级轨；区域底板提高不透明度保持可读性。
 
 3.216.0 说明：
 - 桌面端卡牌浏览、手牌与棋盘改用高清全尺寸卡图；卡牌详情改为大卡图＋右侧宽松文本的双栏排版。

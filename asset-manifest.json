@@ -1,9 +1,9 @@
 {
-  "version": "3.216.0-web",
-  "cacheName": "nivel-web-3.216.0-web-0c11d1c76084",
+  "version": "3.217.0-web",
+  "cacheName": "nivel-web-3.217.0-web-441db224ea54",
   "shell": [
+    "2c01350849efa6f8a73a.wasm",
     "6c56c39d16176f79727d.wasm",
-    "9e5d2f70b19105fab4e6.wasm",
     "icons/icon-192.png",
     "icons/icon-512.png",
     "icons/maskable-512.png",
@@ -42,8 +42,8 @@
     "composeResources/com.nivelarena.decksystem.resources/font/noto_sans_sc_regular.ttf"
   ],
   "all": [
+    "2c01350849efa6f8a73a.wasm",
     "6c56c39d16176f79727d.wasm",
-    "9e5d2f70b19105fab4e6.wasm",
     "composeResources/com.nivelarena.decksystem.resources/files/noto_sans_sc_OFL.txt",
     "composeResources/com.nivelarena.decksystem.resources/files/www/Deck%20List/ST01.csv",
     "composeResources/com.nivelarena.decksystem.resources/files/www/Deck%20List/ST02.csv",

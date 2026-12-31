@@ -1,8 +1,14 @@
-# NIVEL ARENA DECK SYSTEM — Web / PWA 3.216.0
+# NIVEL ARENA DECK SYSTEM — Web / PWA 3.217.0
 
 在线使用：**https://nivel-arena-deck-system.github.io/**
 
 本仓库保存可直接部署的纯静态 Web / PWA 站点。应用在浏览器端运行，完整规则引擎由 Kotlin 编译为 WebAssembly；无需后端服务。
+
+## 3.217.0 更新
+
+- 对战模拟器顶栏的「重选」改为醒目的红底「退出」按钮，AI 演示阶段也可点击，确认后返回模拟大厅。
+- 桌面端最新官方棋盘加入当前领袖的 IP 主题卡垫背景；裁掉旧版右侧等级轨，并提高区域底板不透明度以保持清晰度。
+- 深色、IP、白色主题分别使用适配遮罩。
 
 ## 3.216.0 更新
 
