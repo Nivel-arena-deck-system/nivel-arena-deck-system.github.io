@@ -1,4 +1,4 @@
-NIVEL ARENA DECK SYSTEM — Web/PWA 3.217.0
+NIVEL ARENA DECK SYSTEM — Web/PWA 3.218.0
 =========================================
 
 在线使用：https://nivel-arena-deck-system.github.io/
@@ -8,6 +8,10 @@ NIVEL ARENA DECK SYSTEM — Web/PWA 3.217.0
 
 目录中 sw.js 与 asset-manifest.json 由 scripts/package_web.py 生成，请勿单独移动其中的文件。
 本机预览：python -m http.server 8779 --bind 127.0.0.1
+
+3.218.0 说明：
+- 牌组制造与模拟对战的牌组选择器改为可折叠分组：先显示「预组选项」与「我的牌组」，点开分组后展开牌组清单。
+- 模拟对战把目前编辑中的牌组合并进「我的牌组」，与网站/Android 同步。
 
 3.217.0 说明：
 - 对战模拟器顶栏「重选」改为红底「退出」按钮。

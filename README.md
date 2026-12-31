@@ -1,8 +1,14 @@
-# NIVEL ARENA DECK SYSTEM — Web / PWA 3.217.0
+# NIVEL ARENA DECK SYSTEM — Web / PWA 3.218.0
 
 在线使用：**https://nivel-arena-deck-system.github.io/**
 
 本仓库保存可直接部署的纯静态 Web / PWA 站点。应用在浏览器端运行，完整规则引擎由 Kotlin 编译为 WebAssembly；无需后端服务。
+
+## 3.218.0 更新
+
+- 牌组制造与模拟对战的牌组选择器改为可折叠分组：打开后先选「预组选项」或「我的牌组」，点开分组才展开牌组清单。
+- 模拟对战将“目前编辑的牌组”合并进「我的牌组」，与网站 / Android 保持相同的两层分组。
+- Android 3.218.0 同步更新（versionCode 225）。
 
 ## 3.217.0 更新
 
