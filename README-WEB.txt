@@ -1,4 +1,4 @@
-NIVEL ARENA DECK SYSTEM — Web/PWA 3.218.0
+NIVEL ARENA DECK SYSTEM — Web/PWA 3.219.0
 =========================================
 
 在线使用：https://nivel-arena-deck-system.github.io/
@@ -8,6 +8,12 @@ NIVEL ARENA DECK SYSTEM — Web/PWA 3.218.0
 
 目录中 sw.js 与 asset-manifest.json 由 scripts/package_web.py 生成，请勿单独移动其中的文件。
 本机预览：python -m http.server 8779 --bind 127.0.0.1
+
+3.219.0 说明：
+- 背景音乐新增可视化歌单，可直接点选曲目切换。
+- 我的牌组新增自定义牌组删除；删除当前编辑的牌组时保留未存档草稿。
+- 受击防御面板改为己方资源卡图／数量面板，可下滑收起查看棋盘。
+- 快照使用 JPEG COM 段＋尾码双内嵌，导入改以二进位扫描；剑星移动规则修正。
 
 3.218.0 说明：
 - 牌组制造与模拟对战的牌组选择器改为可折叠分组：先显示「预组选项」与「我的牌组」，点开分组后展开牌组清单。

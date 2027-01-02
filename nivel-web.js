@@ -179,9 +179,31 @@
             if (!jpegBlob) throw new Error('failed to encode poster');
             const jpegBytes = new Uint8Array(await jpegBlob.arrayBuffer());
             const payloadBytes = new TextEncoder().encode(data.delimiter + data.csv);
-            const merged = new Uint8Array(jpegBytes.length + payloadBytes.length);
+            // Embed the deck payload as a standard JPEG COM segment and also keep
+            // the legacy trailing copy. Different Android/browser file providers
+            // preserve one or the other; the importer accepts either.
+            let merged = new Uint8Array(jpegBytes.length + payloadBytes.length);
             merged.set(jpegBytes, 0);
             merged.set(payloadBytes, jpegBytes.length);
+            const segmentLength = payloadBytes.length + 2;
+            if (segmentLength <= 0xFFFF) {
+                const eoiAt = jpegBytes.length >= 2 &&
+                    jpegBytes[jpegBytes.length - 2] === 0xFF &&
+                    jpegBytes[jpegBytes.length - 1] === 0xD9
+                    ? jpegBytes.length - 2
+                    : jpegBytes.length;
+                const segment = new Uint8Array(4 + payloadBytes.length);
+                segment[0] = 0xFF;
+                segment[1] = 0xFE;
+                segment[2] = (segmentLength >> 8) & 0xFF;
+                segment[3] = segmentLength & 0xFF;
+                segment.set(payloadBytes, 4);
+                merged = new Uint8Array(jpegBytes.length + segment.length + payloadBytes.length);
+                merged.set(jpegBytes.subarray(0, eoiAt), 0);
+                merged.set(segment, eoiAt);
+                merged.set(jpegBytes.subarray(eoiAt), eoiAt + segment.length);
+                merged.set(payloadBytes, jpegBytes.length + segment.length);
+            }
             downloadBlob(new Blob([merged], { type: 'image/jpeg' }), fileName);
             if (onReady) onReady();
         } catch (error) {
